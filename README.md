@@ -20,7 +20,8 @@ A simple command-line Student Management System made in Python using OOP. You ca
 ## How to Run
 
 ```bash
-git clone https://github.com/kratagyapandey/PYTHON-MAJOR-PROJECT-.git
+git clone https://github.com/kratagyapandey/Student Management and Performance Analytical System
+.git
 cd PYTHON-MAJOR-PROJECT-
 python main.py
 ```
@@ -101,4 +102,5 @@ Records are saved in `students.json` with the roll number as the key:
 
 Kratagya Pandey
 
-Project Repository: [PYTHON-MAJOR-PROJECT-](https://github.com/kratagyapandey/PYTHON-MAJOR-PROJECT-)
+Project Repository: [PYTHON-MAJOR-PROJECT-](https://github.com/kratagyapandey/Student-Management-and-Performance-Analytical-System/tree/main)
+
