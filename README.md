@@ -102,5 +102,6 @@ Records are saved in `students.json` with the roll number as the key:
 
 Kratagya Pandey
 
-Project Repository: [PYTHON-MAJOR-PROJECT-](https://github.com/kratagyapandey/Student-Management-and-Performance-Analytical-System/tree/main)
+Project Repository: [Student Management and Performance Analytical System
+](https://github.com/kratagyapandey/Student-Management-and-Performance-Analytical-System/tree/main)
 
